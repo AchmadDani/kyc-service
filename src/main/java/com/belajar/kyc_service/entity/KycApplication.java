@@ -23,6 +23,9 @@ public class KycApplication {
     @Column(nullable = false)
     private String nik;
 
+    @Column(nullable = false)
+    private String address;
+
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
     private KycStatus status = KycStatus.SUBMITTED;
